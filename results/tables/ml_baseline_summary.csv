@@ -1,0 +1,5 @@
+metric,value
+regression_rmse_mean,0.06281257190658394
+regression_rmse_sd,0.0009376382913787963
+regression_r2_mean,0.8495539955499233
+classification_accuracy_mean,0.8785524466196735

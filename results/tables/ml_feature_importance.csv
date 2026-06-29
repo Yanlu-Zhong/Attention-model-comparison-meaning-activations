@@ -1,0 +1,10 @@
+feature,importance
+cat__context_context_a,0.4820415997210934
+cat__context_context_b,0.32197758147119254
+cat__context_ambiguous,0.06499607259222273
+num__sequence_predictability,0.06109518242157889
+num__affective_activation,0.023935772739001795
+num__semantic_mapping,0.01967679401051792
+num__visual_control,0.014002878969885835
+num__usage_frequency,0.007033456509117971
+num__contextual_support,0.005240661565388918

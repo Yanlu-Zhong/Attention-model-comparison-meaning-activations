@@ -1,0 +1,8 @@
+column,type,description
+stimulus_id,string,Synthetic stimulus/item identifier.
+semantic_mapping,float,Generic semantic mapping feature.
+sequence_predictability,float,Generic distributional predictability feature.
+usage_frequency,float,Generic usage-frequency feature.
+affective_activation,float,Generic affective activation feature.
+contextual_support,float,Generic context-support feature.
+visual_control,float,Generic display/control feature.

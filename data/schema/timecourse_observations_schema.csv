@@ -1,0 +1,8 @@
+column,type,description
+participant_id,string,Synthetic participant identifier.
+stimulus_id,string,Synthetic stimulus/item identifier.
+context,string,Context condition label in the demo data.
+time_ms,integer,Time bin midpoint in milliseconds.
+candidate,string,One of route_a route_b or baseline.
+fixation_prop,float,Proportion-like time-series value for the candidate at a time bin.
+trial_id,string,Synthetic trial identifier.

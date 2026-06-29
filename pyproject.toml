@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "attention-model-comparison-meaning-activations"
+version = "0.1.0"
+description = "Public workflow for attention-based model comparison of meaning activation dynamics and ML-ready temporal outcome modeling."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Yanlu Zhong"}]
+keywords = ["behavioral data science", "attention modeling", "time series", "model comparison", "machine learning", "language technology", "human-centered AI"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

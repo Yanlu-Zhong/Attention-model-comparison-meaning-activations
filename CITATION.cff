@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Attention Model Comparison of Meaning Activations"
+message: "If you use this workflow, please cite the repository and any downstream paper associated with your application."
+type: software
+authors:
+  - family-names: Zhong
+    given-names: Yanlu
+year: 2026
+version: 0.1.0
+license: MIT
